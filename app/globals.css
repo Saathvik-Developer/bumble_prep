@@ -1,0 +1,410 @@
+@import "tailwindcss";
+
+@plugin "tailwindcss-animate";
+
+@custom-variant dark (&:is(.dark *));
+@theme {
+  --color-success-100: #fdd935; /* Bright Yellow */
+  --color-success-200: #fde467; /* Light Yellow */
+  --color-destructive-100: #fdd935; /* Bright Yellow */
+  --color-destructive-200: #fde467; /* Light Yellow */
+
+  --color-primary-100: #fdd935; /* Bright Yellow */
+  --color-primary-200: #fde467; /* Light Yellow */
+
+  --color-light-100: #fdd935; /* Bright Yellow */
+  --color-light-400: #fde467; /* Light Yellow */
+  --color-light-600: #fdd935; /* Bright Yellow */
+  --color-light-800: #fde467; /* Light Yellow */
+
+  --color-dark-100: #000000; /* Pure Black */
+  --color-dark-200: #101010; /* Off-Black */
+  --color-dark-300: #202020; /* Dark Gray */
+
+  --font-primary: var(--font-primary), "Poppins", sans-serif;
+  --font-secondary: var(--font-secondary), "Montserrat", sans-serif;
+
+  --bg-pattern: url("/pattern.png");
+}
+
+:root {
+  --background: #fdd935; /* Bright Yellow for background */
+  --foreground: #000000; /* Black for text */
+  --card: #000000; /* Black for card backgrounds */
+  --card-foreground: #fdd935; /* Yellow for text in cards */
+  --popover: #000000; /* Black for popover background */
+  --popover-foreground: #fdd935; /* Yellow for popover text */
+  --primary: #000000; /* Black as primary color */
+  --primary-foreground: #fdd935; /* Yellow for text in primary elements */
+  --secondary: #fde467; /* Light Yellow for secondary elements */
+  --secondary-foreground: #000000; /* Black for secondary text */
+  --muted: #fde467; /* Light Yellow for background accents */
+  --muted-foreground: #000000; /* Black for muted text */
+  --accent: #000000; /* Black as accent color */
+  --accent-foreground: #fdd935; /* Yellow for accent text */
+  --destructive: #000000; /* Black for destructive actions */
+  --border: #000000; /* Black for borders */
+  --input: #fdd935; /* Yellow for input background */
+  --ring: #000000; /* Black for focus rings */
+  --chart-1: #000000; /* Black for chart color 1 */
+  --chart-2: #202020; /* Dark Gray for chart color 2 */
+  --chart-3: #303030; /* Medium Gray for chart color 3 */
+  --chart-4: #404040; /* Light Gray for chart color 4 */
+  --chart-5: #505050; /* Lighter Gray for chart color 5 */
+  --sidebar: #fdd935; /* Yellow for sidebar background */
+  --sidebar-foreground: #000000; /* Black for sidebar text */
+  --sidebar-primary: #000000; /* Black for primary sidebar elements */
+  --sidebar-primary-foreground: #fdd935; /* Yellow for sidebar primary text */
+  --sidebar-accent: #202020; /* Dark Gray for sidebar accent */
+  --sidebar-accent-foreground: #fdd935; /* Yellow for sidebar accent text */
+  --sidebar-border: #000000; /* Black for sidebar border */
+  --sidebar-ring: #000000; /* Black for sidebar focus rings */
+}
+
+.dark {
+  --background: #fdd935; /* Bright Yellow */
+  --foreground: #000000; /* Black */
+  --card: #000000; /* Black */
+  --card-foreground: #fdd935; /* Yellow */
+  --popover: #000000; /* Black */
+  --popover-foreground: #fdd935; /* Yellow */
+  --primary: #000000; /* Black */
+  --primary-foreground: #fdd935; /* Yellow */
+  --secondary: #fde467; /* Light Yellow */
+  --secondary-foreground: #000000; /* Black */
+  --muted: #fde467; /* Light Yellow */
+  --muted-foreground: #000000; /* Black */
+  --accent: #000000; /* Black */
+  --accent-foreground: #fdd935; /* Yellow */
+  --destructive: #000000; /* Black */
+  --border: #000000; /* Black */
+  --input: #fdd935; /* Yellow */
+  --ring: #000000; /* Black */
+  --chart-1: #000000; /* Black */
+  --chart-2: #202020; /* Dark Gray */
+  --chart-3: #303030; /* Medium Gray */
+  --chart-4: #404040; /* Light Gray */
+  --chart-5: #505050; /* Lighter Gray */
+  --sidebar: #fdd935; /* Yellow */
+  --sidebar-foreground: #000000; /* Black */
+  --sidebar-primary: #000000; /* Black */
+  --sidebar-primary-foreground: #fdd935; /* Yellow */
+  --sidebar-accent: #202020; /* Dark Gray */
+  --sidebar-accent-foreground: #fdd935; /* Yellow */
+  --sidebar-border: #000000; /* Black */
+  --sidebar-ring: #000000; /* Black */
+}
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-primary);
+    letter-spacing: -0.01em;
+  }
+  p {
+    @apply text-black;
+    font-family: var(--font-primary);
+    font-weight: 400;
+  }
+  h2 {
+    @apply text-3xl font-bold text-black tracking-tight;
+    font-family: var(--font-secondary);
+  }
+  h3 {
+    @apply text-2xl font-bold text-black tracking-tight;
+    font-family: var(--font-secondary);
+  }
+  h4,
+  h5,
+  h6 {
+    @apply font-bold text-black tracking-tight;
+    font-family: var(--font-secondary);
+  }
+  ul {
+    @apply list-disc list-inside;
+  }
+  li {
+    @apply text-black;
+    font-family: var(--font-primary);
+  }
+  button {
+    @apply transform hover:scale-105 transition-transform font-medium;
+  }
+  a {
+    @apply text-black hover:text-gray-800 transition-colors;
+  }
+  input,
+  textarea,
+  select {
+    @apply border-2 border-[#fdd935] bg-black text-[#fdd935] rounded-xl;
+  }
+}
+
+@layer components {
+  .btn-call {
+    @apply inline-block px-7 py-3 font-bold text-sm leading-5 text-black transition-colors duration-150 bg-[#fdd935] border-4 border-black rounded-full shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] focus:outline-none focus:shadow-2xl active:bg-[#fde467] hover:bg-[#fde467] min-w-28 cursor-pointer items-center justify-center overflow-visible transform hover:scale-105 transition-transform;
+
+    .span {
+      @apply bg-[#fdd935] h-[85%] w-[65%];
+    }
+  }
+
+  .btn-disconnect {
+    @apply inline-block px-7 py-3 text-sm font-bold leading-5 text-black transition-colors duration-150 bg-[#fdd935] border-4 border-black rounded-full shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] focus:outline-none focus:shadow-2xl active:bg-[#fde467] hover:bg-[#fde467] min-w-28 transform hover:scale-105 transition-transform;
+  }
+
+  .btn-upload {
+    @apply flex min-h-14 w-full items-center justify-center gap-1.5 rounded-xl border-4 border-[#fdd935] shadow-[4px_4px_0px_0px_rgba(0,0,0,1)];
+  }
+
+  .btn-primary {
+    @apply w-fit !bg-[#fdd935] !text-black hover:!bg-[#fde467] !rounded-full !font-medium px-6 py-2.5 cursor-pointer border-2 border-black shadow-[3px_3px_0px_0px_rgba(0,0,0,0.8)] transform hover:scale-105 transition-all;
+  }
+
+  .btn-secondary {
+    @apply w-fit !bg-black !text-[#fdd935] hover:!bg-gray-900 !rounded-full !font-medium px-6 py-2.5 cursor-pointer border-2 border-[#fdd935] shadow-[3px_3px_0px_0px_rgba(253,217,53,0.4)] transform hover:scale-105 transition-all;
+  }
+
+  .btn-upload {
+    @apply bg-black rounded-full min-h-12 px-5 cursor-pointer border-4 border-[#fdd935] overflow-hidden shadow-[4px_4px_0px_0px_rgba(0,0,0,1)];
+  }
+
+  .card-border {
+    @apply bg-black p-0.5 rounded-2xl w-fit border-4 border-black shadow-[5px_5px_0px_0px_rgba(0,0,0,0.5)] mx-auto;
+  }
+
+  .card {
+    @apply dark-gradient rounded-2xl min-h-full;
+  }
+
+  .form {
+    @apply w-full;
+
+    .label {
+      @apply !text-[#fdd935] !font-bold;
+    }
+
+    .input {
+      @apply !bg-black !rounded-full !min-h-12 !px-5 placeholder:!text-[#fde467] border-4 border-[#fdd935] shadow-[4px_4px_0px_0px_rgba(0,0,0,1)];
+    }
+
+    .btn {
+      @apply !w-full !bg-[#fdd935] !text-black hover:!bg-[#fde467] !rounded-full !min-h-10 !font-bold !px-5 cursor-pointer border-4 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] transform hover:scale-105 transition-transform;
+    }
+  }
+
+  .call-view {
+    @apply flex sm:flex-row flex-col gap-10 items-center justify-between w-full;
+
+    h3 {
+      @apply text-center text-[#fdd935] mt-5 font-bold;
+    }
+
+    .card-interviewer {
+      @apply flex-center flex-col gap-2 p-7 h-[400px] bg-black rounded-xl border-4 border-[#fdd935] flex-1 sm:basis-1/2 w-full shadow-[5px_5px_0px_0px_rgba(253,217,53,0.5)];
+    }
+
+    .avatar {
+      @apply z-10 flex items-center justify-center bg-gradient-to-l from-[#fdd935] to-[#fde467] rounded-full size-[120px] relative border-4 border-black;
+
+      .animate-speak {
+        @apply absolute inline-flex size-5/6 animate-ping rounded-full bg-[#fdd935] opacity-75;
+      }
+    }
+
+    .card-border {
+      @apply border-gradient p-0.5 rounded-xl flex-1 sm:basis-1/2 w-full h-[400px] max-md:hidden;
+    }
+
+    .card-content {
+      @apply flex flex-col gap-2 justify-center items-center p-7 bg-black rounded-xl min-h-full border-4 border-[#fdd935] shadow-[5px_5px_0px_0px_rgba(253,217,53,0.5)];
+    }
+  }
+
+  .transcript-border {
+    @apply border-4 border-[#fdd935] p-0.5 rounded-xl w-full shadow-[5px_5px_0px_0px_rgba(0,0,0,1)];
+
+    .transcript {
+      @apply bg-black rounded-xl min-h-12 px-5 py-3 flex items-center justify-center;
+
+      p {
+        @apply text-lg text-center text-[#fdd935] font-bold;
+      }
+    }
+  }
+
+  .section-feedback {
+    @apply flex flex-col gap-8 max-w-5xl mx-auto max-sm:px-4 text-lg leading-7;
+
+    .buttons {
+      @apply flex w-full justify-evenly gap-4 max-sm:flex-col max-sm:items-center;
+    }
+  }
+
+  .auth-layout {
+    @apply flex items-center justify-center mx-auto max-w-7xl min-h-screen max-sm:px-4 max-sm:py-8;
+  }
+
+  .root-layout {
+    @apply flex mx-auto max-w-7xl flex-col gap-12 my-12 px-16 max-sm:px-4 max-sm:my-8 bg-[#FDD935] rounded-3xl border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,0.5)];
+  }
+
+  .card-cta {
+    @apply flex flex-row bg-black rounded-xl px-16 py-10 items-center justify-between max-sm:px-4 border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,0.5)] mx-auto;
+  }
+
+  .interviews-section {
+    @apply flex flex-wrap gap-8 max-lg:flex-col w-full items-stretch justify-center;
+  }
+
+  .interview-text {
+    @apply text-lg text-center text-black font-bold;
+  }
+
+  .progress {
+    @apply h-2 text-[5px] font-bold bg-[#fdd935] rounded-full flex-center;
+  }
+
+  .tech-tooltip {
+    @apply absolute bottom-full mb-1 hidden group-hover:flex px-2 py-1 text-xs text-black bg-[#fdd935] rounded-md shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] border-2 border-black font-bold;
+  }
+
+  .card-interview {
+    @apply bg-black rounded-xl min-h-full flex flex-col p-6 relative overflow-hidden gap-10 justify-between border-4 border-[#fdd935] shadow-[5px_5px_0px_0px_rgba(253,217,53,0.5)] transform hover:scale-[1.02] transition-transform;
+
+    .badge-text {
+      @apply text-sm font-bold capitalize text-black;
+    }
+  }
+}
+@utility dark-gradient {
+  @apply bg-gradient-to-b from-[#000000] to-[#101010];
+}
+
+@utility border-gradient {
+  @apply bg-gradient-to-b from-[#fdd935] to-[#fde467];
+}
+
+@utility pattern {
+  @apply bg-[url('/pattern.png')] bg-top bg-repeat-x bg-contain;
+}
+
+@utility honeycomb {
+  background-color: #fdd935;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='100' viewBox='0 0 56 100'%3E%3Cpath d='M28 66L0 50L0 16L28 0L56 16L56 50L28 66L28 100' fill='none' stroke='%23000000' stroke-opacity='0.05' stroke-width='2'/%3E%3Cpath d='M28 0L28 34L0 50L0 84L28 100L56 84L56 50L28 34' fill='none' stroke='%23000000' stroke-opacity='0.05' stroke-width='2'/%3E%3C/svg%3E");
+}
+
+@utility dark-gradient-bee {
+  @apply bg-gradient-to-b from-[#000000] to-[#101010];
+}
+
+@utility honey-gradient {
+  @apply bg-gradient-to-l from-[#fdd935] to-[#fde467];
+}
+
+@utility flex-center {
+  @apply flex items-center justify-center;
+}
+
+@utility animate-fadeIn {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@utility animate-bounce {
+  animation: bounce 1s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@utility animate-pulse {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes slideIn {
+  0% {
+    opacity: 0;
+    transform: translateX(100px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@utility animate-slideIn {
+  animation: slideIn 0.5s ease-out forwards;
+}
+
+
